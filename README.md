@@ -1,5 +1,5 @@
 
-# Smart Roster Management System
+# Smart Roster Management System --Sumit Pathak
 
 A full-stack **Java 17 · Spring Boot 3 · MySQL · Hibernate (JPA) · React · Tailwind CSS** roster management application built for the **Datastraw Tech Internship Assessment**. It packages cleanly into **one executable JAR** (`target/smart-roster.jar`) that serves both the REST API and the React dashboard for straightforward AWS deployment.
 
